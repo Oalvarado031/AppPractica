@@ -1,0 +1,10 @@
+# FitTrack Pro
+
+Aplicación móvil desarrollada en Android con Jetpack Compose para el seguimiento de rutinas de gimnasio y hábitos saludables. La app cuenta con tres pantallas conectadas mediante navegación: una pantalla de registro con validaciones de formulario, un dashboard principal con estadísticas diarias y la rutina del día, y un perfil de usuario con logros, progreso semanal y configuración. Incluye soporte para modo claro y oscuro intercambiable desde cualquier pantalla. Proyecto realizado como práctica de la materia de Desarrollo Móvil en la Universidad Americana (UAM) por Oscar Alvarado.
+
+## Instrucciones de ejecución
+
+1. Abrir el proyecto en Android Studio (Hedgehog o superior).
+2. Esperar a que Gradle sincronice las dependencias automáticamente.
+3. Conectar un dispositivo Android o iniciar un emulador con API 24 o superior.
+4. Presionar el botón Run ▶️ para compilar y ejecutar la aplicación.
